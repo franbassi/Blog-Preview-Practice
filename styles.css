@@ -1,0 +1,77 @@
+body {
+	background-color: hsl(47, 88%, 63%);
+}
+.card {
+	display: flex;
+	flex-direction: column;
+	width: 320px;
+	height: auto;
+	background-color: hsl(0, 0%, 100%);
+	margin: 10% auto;
+	padding: 20px;
+	
+	/*Border elements*/
+	
+	border-radius: 16px;
+	box-shadow: 8px 8px 0 #000000;
+	border: 1px solid #000000;
+}
+.card img {
+	border-radius: 16px;
+	max-width: 98%;
+}
+.card-title {
+	background-color: hsl(47, 88%, 63%);
+	font-family: "Figtree";
+	margin-top: 24px;
+	width: 78px;
+	height: 28px;
+	border-radius: 4px;
+	font-size: 7px;
+	font-weight: 800;
+	text-align: center;
+}
+h1 {
+	margin-bottom: 10px;
+	text-align: center;
+	margin-top: 6px;
+}
+h2 {
+	font-family: "Figtree";
+	font-size: 12px;
+	font-weight: 500;
+	margin-bottom: 12px;
+	margin-top: 12px;
+}
+h3 {
+	font-family: "Figtree";
+	font-size: 23px;
+	font-weight: 800;
+	margin-bottom: 0;
+	margin-top: 5px;
+}
+h3:hover {
+	color: hsl(47, 88%, 63%);
+	transition: 0.3s;
+}
+p {
+	font-family: "Figtree";
+	font-size: 16px;
+	color: hsl(0, 0%, 42%);
+	font-weight: 500;
+}
+#card-footer {
+	display: flex;
+	margin-top: 12px;
+}
+#card-footer img {
+	width: 30px;
+	height: 30px;
+}
+h4 {
+	font-family: "Figtree";
+	font-size: 14px;
+	margin-left: 10px;
+	margin-top: 7px;
+	
+}
